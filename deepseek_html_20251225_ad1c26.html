@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Interativo - Olá / Bem Vindo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👋</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Site Interativo</h1>
+            <p class="subtitle">Clique na saudação para interagir</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <div id="greeting-container">
+                    <h2 id="greeting" class="greeting-text" onclick="changeGreeting()">Olá</h2>
+                    <p class="instruction">Clique na palavra acima para mudar</p>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-box">
+                        <span class="stat-label">Cliques:</span>
+                        <span id="click-count" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">Status:</span>
+                        <span id="current-status" class="stat-value">Olá</span>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button onclick="resetCounter()" class="btn reset-btn">Zerar Contador</button>
+                    <button onclick="toggleTheme()" class="btn theme-btn">Alternar Tema</button>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3>Como funciona:</h3>
+                <ul>
+                    <li>A palavra "Olá" está em preto, conforme solicitado</li>
+                    <li>Clique na palavra para mudar para "Bem vindo"</li>
+                    <li>Clique novamente para voltar para "Olá"</li>
+                    <li>O contador registra quantas vezes você clicou</li>
+                    <li>Use os botões para controlar a experiência</li>
+                </ul>
+                
+                <div class="github-info">
+                    <h3>📁 Hospedado no GitHub Pages</h3>
+                    <p>Este site está online através do GitHub Pages.</p>
+                    <p><strong>URL:</strong> https://[seu-usuario].github.io/[nome-repositorio]</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Site criado com HTML, CSS e JavaScript</p>
+            <p class="footer-note">Hospedado gratuitamente no GitHub Pages</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
